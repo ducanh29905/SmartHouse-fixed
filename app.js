@@ -2,7 +2,7 @@
 const PROJECT_RESOURCES = {
   figma: "https://www.figma.com/design/nbfeTWeuq0GmdO0Smngt63/Smart-House-%E2%80%93-UI-UX-Design?node-id=0-1&t=UllKeN3jyrlEFrhB-0",
   report: "./Bài 4.1 IOT.pdf",
-  github: "https://github.com/ducanh2909/smart-house-iot",
+  github: "https://github.com/ducanh29905/SmartHouse-fixed",
   swagger: "https://kocoaitui-3650524.postman.co/workspace/d665b751-7723-46b7-8fe2-1b78dc798ada"
 };
  
